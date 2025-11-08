@@ -1,0 +1,26 @@
+{
+  "voice_name": "Antoni",
+  "style": "Inspiring Cinematic",
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "speaking_rate": 0.98,
+  "pitch": 1,
+  "volume_gain_db": -1.5,
+  "emotion_strength": 0.9,
+  "reverb_level": 0.15,
+  "equalizer": {
+    "low_shelf": 3.5,
+    "mid": 0.8,
+    "high_shelf": 2.5
+  },
+  "background_track": {
+    "name": "Epic_Cinematic_PianoRise",
+    "volume": -10,
+    "fade_in_sec": 2,
+    "fade_out_sec": 3,
+    "sync_mode": "align_to_pauses"
+  },
+  "output_format": "mp3",
+  "sample_rate": 48000,
+  "bitrate_kbps": 320
+}
